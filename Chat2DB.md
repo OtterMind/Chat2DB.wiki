@@ -15,3 +15,6 @@
 
 ### Q: 前端运行yarn安装依赖，卡在Electron无响应
   A: 1. 可以尝试修改镜像  2.修改.npmrc中Electron镜像地址（[参考文章](https://www.cnblogs.com/makalochen/p/16154510.html#%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95)）
+
+### Q: 新建链接之后，表是空的
+  A: 需要在链接顶部切换到对应的数据库即可，参考这里 -> https://github.com/chat2db/Chat2DB/issues/439
