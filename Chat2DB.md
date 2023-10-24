@@ -18,3 +18,6 @@
 
 ### Q: 新建链接之后，表是空的
   A: 需要在链接顶部切换到对应的数据库即可，参考这里 -> https://github.com/chat2db/Chat2DB/issues/439
+
+### Q: 可视化修改数据为什么报错：Each SOL statement should update no more than one record. Please use a unlque key for updates。
+  A: 如果你的表没有唯一键，并且有N条长的一模一样的数据，这时你修改其中一条数据，在技术层面没办法知道你期望修改的是哪条。
