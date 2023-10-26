@@ -21,3 +21,5 @@
 
 ### Q: 可视化修改数据为什么报错：Each SOL statement should update no more than one record. Please use a unlque key for updates。
   A: 如果你的表没有唯一键，并且有N条长的一模一样的数据，这时你修改其中一条数据，在技术层面没办法知道你期望修改的是哪条。
+### Q: AI功能报错：出现异常,请在帮助中查看详细日志：CHAT2DB_SERVICE_ERROR
+  A: 表字段过多，可以少选几张表试试
