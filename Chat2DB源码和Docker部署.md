@@ -73,6 +73,9 @@ _**注意**_：本项目必须由Open JDK17及以上（不是Oracle JDK）支持
 
 3. **启动项目**：使用‘yarn run start:web’打开项目。
 <img width="690" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/f24dbf5a-817b-48af-a21a-2817846626a2">
+
+出现下图出现的端口时，代表启动成功！
+
 <img width="691" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/78f829bb-f3ed-4203-b980-16a976e4efa1">
 
 
