@@ -1,8 +1,64 @@
+本项目支持源码编译部署和Docker部署，简单起见我们优先推荐Docker部署！
+
+# Docker部署
+## 命令行操作：
+1. 拉取chat2db镜像
+<img width="1219" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/b41e6639-0023-4de3-b6c4-94daac3d8398">
+
+2. 查看镜像，可以看到拉取成功。
+<img width="961" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/a4d5f608-7206-4cf8-be6c-3a3f19f32eec">
+
+
+3. 启动chat2db镜像，更改名称（chat2db）和端口号（10824），启动成功后用‘docker ps’可以看到正在运行中的容器。
+
+命令：_**docker run -itd chat2db/chat2db:latest -p 10824:10824 --name chat2db**_
+
+<img width="1218" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/26adca84-1641-4e9f-b592-87e2c0fdbba9">
+
+
+4. 打开网页输入‘localhost:10824’成功！
+
+<img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/5d6ee97a-922b-4f8e-9d00-64fba580667c">
+
+
+
+
+## 客户端Docker部署（在客户端上可视化操作）：
+
+1. 打开docker客户端，在应用商店中搜索‘chat2db’，选择第一10K+下载量，最新版本并‘pull‘镜像
+
+<img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/5db1947b-6d82-448c-bc13-471f48d81ec5">
+
+<img width="801" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/520b9d81-4147-4068-8761-d721a3b67a97">
+
+2. 点击左侧‘Images’进入镜像界面，启动镜像
+
+<img width="297" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/9010ecc2-656d-4aa1-badb-26102914d193">
+
+
+<img width="1164" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/e9a0cf2b-8980-4439-9a9c-fb73b08f2abf">
+
+3. 启动镜像后会弹出窗口，按照下图设置镜像参数
+
+<img width="550" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/d722aed6-55f4-4f83-8dbf-7bf7202723b0">
+
+4. 启动完成后，点击左侧‘Contains’进入容器界面，检查容器运行状态
+
+<img width="298" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/593d6aec-78e1-41ff-8be1-dae4860ed1b1">
+
+
+<img width="1122" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/ea0c8b84-bede-4e4d-a8ea-41226fa8d952">
+
+5. 打开网页输入‘localhost:10824’成功！
+<img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/5d6ee97a-922b-4f8e-9d00-64fba580667c">
+
+
+
 # 源码部署
 ## 运行环境
 ![image](https://github.com/chat2db/Chat2DB/assets/157001655/409a4f22-44dc-409f-a83a-18dcba2e8178)
 
-_**注意**_：本项目必须由**Open JDK17及以上（不是Oracle JDK）**支持，Node版本在16及以上。
+_**注意**_：本项目必须由Open JDK17及以上（不是Oracle JDK）支持，Node版本在16及以上。
 
 ### 前端部署（本次部署默认由IDEA实现）
 1. **进入目录**：首先进入项目工程的‘chat2db-client’目录下：
@@ -45,21 +101,12 @@ _**注意**_：本项目必须由**Open JDK17及以上（不是Oracle JDK）**�
 
 <img width="689" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/f2b45744-f9cc-4c7a-b28a-5ac65859d8c8">
 
-4. **启动程序**：启动Java后端程序（本次部署默认由IDEA实现）
-
-- 方式1:使用‘java -jar’命令启动项目
-命令： _java -jar chat2db-server-start.jar --spring.profiles.active=release_
-
-<img width="853" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/4bdc9dfc-e2e3-4b24-889b-e708be0d058d">
-
-
-
-- 方式2:直接在IDEA的启动类中启动
+4. **启动程序**：启动Java后端程序（本次部署默认由IDEA实现），直接在IDEA的启动类中启动
 
 <img width="1469" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/f0ad26e0-5dc8-4c02-966e-0eeb4680780b">
 
 
-以上步骤完成后，就可以看到网页端已经成功打开啦！
+以上步骤完成后，就可以看到网页端已经成功打开啦！网页启动端口是8000.
 
 <img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/a8a6d9e2-8c1b-4d98-a269-06503b5e201c">
 
@@ -118,54 +165,3 @@ Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:com
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/7379d73abd304da7a417b388697a6d2e.png)
 
 
-# Docker部署
-## 命令行操作：
-1. 拉取chat2db镜像
-<img width="1219" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/b41e6639-0023-4de3-b6c4-94daac3d8398">
-
-2. 查看镜像，可以看到拉取成功。
-<img width="961" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/a4d5f608-7206-4cf8-be6c-3a3f19f32eec">
-
-
-3. 设置镜像源，更改名称（chat2db）和端口号（10824），使用‘docker ps’可以看到正在运行中的容器。
-
-命令：_**docker run -itd chat2db/chat2db:latest -p 10824:10824 --name chat2db**_
-
-<img width="1218" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/26adca84-1641-4e9f-b592-87e2c0fdbba9">
-
-
-4. 打开网页输入‘localhost：10824’成功！
-
-<img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/5d6ee97a-922b-4f8e-9d00-64fba580667c">
-
-
-
-
-## 可视化操作（在客户端上操作）：
-
-1. 打开docker客户端，在应用商店中搜索‘chat2db’，选择第一10K+下载量，最新版本并‘pull‘镜像
-
-<img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/5db1947b-6d82-448c-bc13-471f48d81ec5">
-
-<img width="801" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/520b9d81-4147-4068-8761-d721a3b67a97">
-
-2. 启动镜像
-
-<img width="297" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/9010ecc2-656d-4aa1-badb-26102914d193">
-
-
-<img width="1164" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/e9a0cf2b-8980-4439-9a9c-fb73b08f2abf">
-
-3. 设置镜像参数
-
-<img width="550" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/d722aed6-55f4-4f83-8dbf-7bf7202723b0">
-
-4. 检查容器运行状态
-
-<img width="298" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/593d6aec-78e1-41ff-8be1-dae4860ed1b1">
-
-
-<img width="1122" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/ea0c8b84-bede-4e4d-a8ea-41226fa8d952">
-
-5. 打开网页输入‘localhost：10824’成功！
-<img width="1470" alt="image" src="https://github.com/chat2db/Chat2DB/assets/157001655/5d6ee97a-922b-4f8e-9d00-64fba580667c">
