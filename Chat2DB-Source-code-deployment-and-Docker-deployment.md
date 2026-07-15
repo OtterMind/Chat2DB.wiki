@@ -1,1 +1,0 @@
-https://chat2db.ai/resources/docs/question/private-deployment
